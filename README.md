@@ -39,6 +39,11 @@
 
 # 🚀 **One-Command Installation**
 
+From an existing checkout, run `bash scripts/preflight.sh` to check the local
+Termux shell, CPU architecture and storage (at least 3000 MiB). This does not
+install anything, check network access or inspect credentials. The report is
+an early suitability check, not an installation guarantee.
+
 ### **Copy and paste this in Termux:**
 
 ```bash
