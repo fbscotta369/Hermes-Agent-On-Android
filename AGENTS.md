@@ -1,3 +1,7 @@
+<!-- aiia:a2a-entry:v1 -->
+**Multi-Agent Ready:** start with [the task router](a2a/AGENT-ENTRY.md) ([machine-readable index](a2a/agent-index.json)). The repository-specific rules below still apply.
+<!-- /aiia:a2a-entry:v1 -->
+
 # AGENTS.md — Hermes Agent for Android (Termux)
 
 Shared instructions for every coding agent on this repo: Codex, Hermes Agent and Antigravity read this file directly; Claude Code reads it via CLAUDE.md. Keep it under ~8,000 characters. Detail goes in `a2a/`.

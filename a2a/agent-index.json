@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "repository": "Hermes-Agent-On-Android",
+  "baseline": {
+    "commit": "43fb7e1024303951b735df6dc7d8d4e76c71eef8",
+    "branch": "main"
+  },
+  "entry": "a2a/AGENT-ENTRY.md",
+  "rules": "AGENTS.md",
+  "purpose": "See the orientation sources; this index is navigation, not a runtime or release claim.",
+  "routes": {
+    "orient": [
+      "README.md",
+      "a2a/WHAT.md",
+      "a2a/TECHNICAL.md"
+    ],
+    "resume": [
+      "a2a/STATE.md",
+      "a2a/TASKS.md",
+      "a2a/ISSUES.md"
+    ],
+    "decisions": [
+      "a2a/DECISIONS.md",
+      "a2a/LOG.md",
+      "a2a/hub/README.md"
+    ],
+    "implement": [
+      "scripts",
+      "a2a/TECHNICAL.md"
+    ],
+    "validate": [
+      "tests"
+    ]
+  },
+  "unmapped": [
+    "release"
+  ],
+  "handoff_required": [
+    "task",
+    "repo",
+    "base_sha",
+    "branch",
+    "worktree_if_any",
+    "changed_paths",
+    "verification_and_limits",
+    "release_status",
+    "next_step"
+  ]
+}
